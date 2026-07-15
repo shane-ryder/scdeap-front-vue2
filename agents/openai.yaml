@@ -1,0 +1,4 @@
+interface:
+  display_name: "SCDEAP Front Vue2"
+  short_description: "Generate SCDEAP Vue 2 pages, views, routes, modals, and APIs"
+  default_prompt: "Use $scdeap-front-vue2 to generate a SCDEAP-style Vue 2 list page, detail page, modal, router config, API module, view config, or explain how to use the skill."

@@ -1,0 +1,20 @@
+{
+  "path": "/待替换目录path",
+  "name": "待替换目录name",
+  "meta": {
+    "title": "待替换目录title",
+    "icon": "待替换目录icon"
+  },
+  "component": "() => import('@/components/main/LocalMain.vue')",
+  "children": [
+    {
+      "path": "待替换子菜单path",
+      "name": "待替换子菜单name",
+      "meta": {
+        "title": "待替换子菜单title",
+        "rootRouter": "待替换目录name"
+      },
+      "component": "() => import('@/待替换子菜单组件路径')"
+    }
+  ]
+}

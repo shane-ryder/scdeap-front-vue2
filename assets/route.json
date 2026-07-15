@@ -1,0 +1,9 @@
+{
+  "path": "待替换子菜单path",
+  "name": "待替换子菜单name",
+  "meta": {
+    "title": "待替换子菜单title",
+    "rootRouter": "待替换目录name"
+  },
+  "component": "() => import('@/待替换子菜单组件路径')"
+}

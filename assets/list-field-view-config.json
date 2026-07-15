@@ -1,0 +1,61 @@
+{
+  "moduleName": "示例模型名称",
+  "moduleDesc": "示例列表模型说明",
+  "viewNo": "demo_search_result_fields",
+  "viewName": "示例列表表头视图",
+  "viewDesc": "用于 listConfig.tableViewNo 的字段视图配置",
+  "viewType": "1",
+  "layoutType": "4",
+  "viewCols": [
+    {
+      "fieldName": "unitName",
+      "fieldDesc": "厂商名称",
+      "showType": "label",
+      "sort": 0,
+      "compLength": "180",
+      "dictType": "",
+      "dictParentId": "",
+      "dictParentValue": ""
+    },
+    {
+      "fieldName": "installedDeviceCount",
+      "fieldDesc": "已安装设备数量",
+      "showType": "label",
+      "sort": 10,
+      "compLength": "140",
+      "dictType": "",
+      "dictParentId": "",
+      "dictParentValue": ""
+    },
+    {
+      "fieldName": "contactName",
+      "fieldDesc": "联系人",
+      "showType": "label",
+      "sort": 20,
+      "compLength": "140",
+      "dictType": "",
+      "dictParentId": "",
+      "dictParentValue": ""
+    },
+    {
+      "fieldName": "contactPhone",
+      "fieldDesc": "联系人电话",
+      "showType": "label",
+      "sort": 30,
+      "compLength": "160",
+      "dictType": "",
+      "dictParentId": "",
+      "dictParentValue": ""
+    },
+    {
+      "fieldName": "enable",
+      "fieldDesc": "状态",
+      "showType": "label",
+      "sort": 40,
+      "compLength": "120",
+      "dictType": "",
+      "dictParentId": "",
+      "dictParentValue": ""
+    }
+  ]
+}
